@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-17T11:00:11.353Z",
+ "updated": "2026-12-18T10:36:42.576Z",
  "items": {
   "Afterglow": {
    "stars": 0,
-   "downloads": 1,
+   "downloads": 2,
    "updated": "2026-11-26T07:27:17Z"
   },
   "Almanac": {
@@ -33,7 +33,7 @@
   },
   "Halcyon": {
    "stars": 0,
-   "downloads": 1,
+   "downloads": 2,
    "updated": "2026-11-26T07:27:53Z"
   },
   "Megacity": {
@@ -43,7 +43,7 @@
   },
   "Meridian": {
    "stars": 0,
-   "downloads": 1,
+   "downloads": 2,
    "updated": "2026-11-26T07:28:06Z"
   },
   "Metro": {
@@ -58,7 +58,7 @@
   },
   "NeonTokyo": {
    "stars": 0,
-   "downloads": 3,
+   "downloads": 4,
    "updated": "2026-11-26T07:28:25Z"
   },
   "Nexus": {
@@ -78,7 +78,7 @@
   },
   "Phosphor": {
    "stars": 0,
-   "downloads": 1,
+   "downloads": 2,
    "updated": "2026-11-26T07:28:50Z"
   },
   "Reliquary": {
@@ -93,7 +93,7 @@
   },
   "Shelter": {
    "stars": 0,
-   "downloads": 1,
+   "downloads": 2,
    "updated": "2026-11-26T07:29:09Z"
   },
   "Silverbane": {
@@ -108,12 +108,12 @@
   },
   "Kestrel": {
    "stars": 0,
-   "downloads": 2,
+   "downloads": 4,
    "updated": "2026-11-26T07:29:28Z"
   },
   "com.originalswayze.kestrel": {
    "stars": 0,
-   "downloads": 3,
+   "downloads": 5,
    "updated": "2026-11-26T07:10:32Z"
   }
  }
