@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T11:34:01.478Z",
+ "updated": "2026-12-25T11:35:39.376Z",
  "items": {
   "Afterglow": {
    "stars": 1,
@@ -88,7 +88,7 @@
   },
   "Sentinel": {
    "stars": 1,
-   "downloads": 1,
+   "downloads": 2,
    "updated": "2026-11-26T07:29:03Z"
   },
   "Shelter": {
@@ -108,12 +108,12 @@
   },
   "Kestrel": {
    "stars": 0,
-   "downloads": 4,
+   "downloads": 5,
    "updated": "2026-11-26T07:29:28Z"
   },
   "com.originalswayze.kestrel": {
    "stars": 0,
-   "downloads": 7,
+   "downloads": 9,
    "updated": "2026-11-26T07:10:32Z"
   }
  }
