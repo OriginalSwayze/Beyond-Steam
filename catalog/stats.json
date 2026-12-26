@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T11:35:39.376Z",
+ "updated": "2026-12-26T11:00:25.975Z",
  "items": {
   "Afterglow": {
    "stars": 1,
@@ -8,7 +8,7 @@
   },
   "Almanac": {
    "stars": 1,
-   "downloads": 3,
+   "downloads": 4,
    "updated": "2026-11-26T07:27:23Z"
   },
   "Chitin": {
@@ -18,7 +18,7 @@
   },
   "Cipher": {
    "stars": 1,
-   "downloads": 2,
+   "downloads": 3,
    "updated": "2026-11-26T07:27:35Z"
   },
   "CutPaste": {
@@ -68,7 +68,7 @@
   },
   "Obsidian": {
    "stars": 0,
-   "downloads": 1,
+   "downloads": 2,
    "updated": "2026-11-26T07:28:37Z"
   },
   "Overdrive": {
